@@ -113,6 +113,6 @@ _*Время - среднее_
 ![Graph](https://pp.userapi.com/c849528/v849528450/8b883/s5cn9xcXtgI.jpg)
 
 
-* [Google sheet](https://docs.google.com/spreadsheets/d/1jL3tPC6aQkj7S7GmP39NIMn_mYtf4HAOmR8ooM6UAsQ/edit#gid=0)
+* [Google sheet](https://docs.google.com/spreadsheets/d/1Xg00DkVGNO7GvnI5sqZgUn10vK4aohrIRMKBu00kvjk/edit?usp=sharing)
 * Код можно посмотреть здесь: [github gist](https://gist.github.com/Timur00Kh/694e5a298ba1817ec9b57458030bba7a)
 
