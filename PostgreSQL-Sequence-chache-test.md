@@ -62,7 +62,7 @@ INSERT INTO time_keeper VALUES ('1000', i);
 ## Как повторить?
 1. Применить [скрипт](https://gist.github.com/Timur00Kh/694e5a298ba1817ec9b57458030bba7a) к базе данных.
 1. Войти в БД с консоли `~$ psql -U username -W db_name`.
-1. Запустить функцию ```SELECT do_cache_test();```
+1. Запустить функцию ```SELECT do_cache_test();``` (желательно несколько раз)
 1. Получить данные. (Тут красиво не получилось) 
 
 Данные хранятся в микросекундах, поэтому делим на 1000, чтобы получить в _ms_.
@@ -110,7 +110,7 @@ SELECT delete_cache_test();
 _*Время - среднее_
 
 ### График:
-![Graph](https://pp.userapi.com/c849528/v849528450/8b883/s5cn9xcXtgI.jpg)
+![Graph](https://pp.userapi.com/c849528/v849528328/8ccce/bDqiVbz-JCI.jpg)
 
 
 * [Google sheet](https://docs.google.com/spreadsheets/d/1Xg00DkVGNO7GvnI5sqZgUn10vK4aohrIRMKBu00kvjk/edit?usp=sharing)
