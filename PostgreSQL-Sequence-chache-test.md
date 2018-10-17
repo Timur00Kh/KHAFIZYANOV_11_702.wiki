@@ -40,3 +40,23 @@ DECLARE
 	END;
 $$;
 ```
+## Как замерять?
+Выбрал такой способ:
+```
+timer := clock_timestamp();
+/* INSERT */
+timer := clock_timestamp() - timer;
+```
+
+## Где хранить?
+Т.к. с массивами и строками ничего не получилось, решил создать отдельную таблицу, где будут храниться все измерения.
+```
+CREATE TABLE time_keeper (
+  type VARCHAR(10),
+  microisecs INT
+);
+
+/* Вставка данных */
+i := extract(microseconds from timer) :: int;
+INSERT INTO time_keeper VALUES ('1000', i);
+```
